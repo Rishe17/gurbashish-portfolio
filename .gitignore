@@ -1,7 +1,22 @@
+# Dependencies & build
 node_modules/
 dist/
-.vercel/
+coverage/
 *.tsbuildinfo
+
+# Deployment & local env
+.vercel/
 .env
 .env.local
+.env.*
+!.env.example
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS / IDE
 .DS_Store
+Thumbs.db
+.vscode/
+.idea/
