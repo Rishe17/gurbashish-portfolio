@@ -121,7 +121,7 @@ export function App() {
                 Selected Engineering Work
               </h2>
               <p className="mt-1 text-sm text-[#D4D4D8]">
-                Four flagship systems spanning RAG, streaming data, telemetry, and ML ranking.
+                Four flagship systems spanning RAG, 3D LiDAR, telemetry, and ML ranking.
               </p>
             </div>
 

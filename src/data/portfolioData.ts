@@ -37,7 +37,7 @@ export const PROFILE = {
 } as const;
 
 export const PROOF_METRICS = [
-  '15K+ rec/sec CDC Pipeline',
+  '2M-pt LiDAR → 3D MeshForge',
   '89% Top-3 RAG Precision',
   'BEL & Swarna Raisins Intern',
   '8.89 GPA · Class of 2027',
@@ -54,17 +54,19 @@ export const PROJECTS: readonly Project[] = [
       'Cyclic LangGraph StateGraph (Planner, Executor, Evaluator) over SQLite and Qdrant hybrid search with cross-encoder reranking and vLLM SSE streaming (<150ms TTFT, 94% error recovery).',
     tags: ['Python', 'LangGraph', 'Qdrant'],
     githubUrl: 'https://github.com/Rishe17/autonomous_agent_rag_engine',
+    liveUrl: 'https://rishe17.github.io/autonomous_agent_rag_engine/',
   },
   {
-    id: 'distributed-cdc-pipeline',
-    title: 'Distributed CDC Streaming Pipeline',
-    metric: '15,000+ records/sec throughput',
+    id: '3d-meshforge',
+    title: '3D MeshForge (3d-meshforge)',
+    metric: '2M-pt budget · 60 FPS WebGL · 10mm QA bands',
     summary:
-      'Real-time database sync and transaction ingestion pipeline engineered for zero-drop reliability.',
+      'Turns raw industrial LiDAR scans into sharp 3D meshes and browser-based inspection models with automated defect heatmaps.',
     technical:
-      'Multi-threaded micro-batch ingestion (300K+ events/sec buffer) with HMAC-SHA256 verification, token-bucket rate limiting, non-blocking schema updates, and dead-letter queue isolation.',
-    tags: ['Python', 'SQL', 'Docker'],
-    githubUrl: 'https://github.com/Rishe17/distributed_cdc_ingestion_engine',
+      'Headless Python/FastAPI pipeline combining narrow-band RIMLS Marching Cubes meshes, 40-byte float32 GLSL EDL surfels, ICP deviation heatmaps, WebSocket telemetry, and Docker.',
+    tags: ['Python', 'Open3D', 'Docker'],
+    githubUrl: 'https://github.com/Rishe17/3d-meshforge',
+    liveUrl: 'https://rishe17.github.io/3d-meshforge/',
   },
   {
     id: 'cansat-telemetry-pipeline',
@@ -76,6 +78,7 @@ export const PROJECTS: readonly Project[] = [
       'FastAPI and SQLite telemetry backend fusing IMU, barometer, and GPS streams with adaptive Kalman filtering, a 5-model outage-bridging ensemble, and edge TinyML classification (50% lower latency).',
     tags: ['FastAPI', 'SQLite', 'TinyML'],
     githubUrl: 'https://github.com/Rishe17/cansat-sense-fusion',
+    liveUrl: 'https://rishe17.github.io/cansat-sense-fusion/',
   },
   {
     id: 'revealed-lab',
@@ -86,8 +89,8 @@ export const PROJECTS: readonly Project[] = [
     technical:
       'Two-stage retrieval and re-ranking pipeline pairing FAISS dense candidate search with PyTorch behavioral scoring, raising top-5 ranking quality from 0.35 to 0.98 NDCG@5.',
     tags: ['PyTorch', 'FAISS', 'Python'],
-    // TODO: Replace with direct repository URL once confirmed public.
-    githubUrl: 'https://github.com/Rishe17',
+    githubUrl: 'https://github.com/Rishe17/revealed-lab',
+    liveUrl: 'https://rishe17.github.io/revealed-lab/',
   },
 ];
 
