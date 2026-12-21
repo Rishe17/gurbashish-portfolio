@@ -117,7 +117,7 @@ export const EXPERIENCE: readonly ExperienceItem[] = [
 
 export const CORE_STACK: readonly StackRow[] = [
   { label: 'Languages', items: 'Python, C++, Java, SQL' },
-  { label: 'Backend & Data', items: 'FastAPI, PostgreSQL, SQLite, Docker, CDC Streaming' },
+  { label: 'Backend & Data', items: 'FastAPI, PostgreSQL, SQLite, Docker, WebSockets' },
   { label: 'AI & ML', items: 'PyTorch, LangGraph, vLLM, Qdrant, FAISS, Scikit-learn' },
   { label: 'Systems & Tools', items: 'Linux/Windows, Git, GitHub Actions, Open3D' },
 ];
