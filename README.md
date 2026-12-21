@@ -6,7 +6,8 @@ Personal software engineering portfolio built with **React 19**, **TypeScript**,
 ![React](https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=black)
 ![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)
 
-- **Live Site:** https://gurbashish-portfolio.vercel.app
+- **Live Site (Vercel):** https://gurbashish-portfolio.vercel.app
+- **Mirror (GitHub Pages):** https://rishe17.github.io/gurbashish-portfolio/
 
 ---
 

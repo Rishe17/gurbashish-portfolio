@@ -74,7 +74,7 @@ export const PROFILE = {
   phone: '+91-7657026287',
   github: 'https://github.com/Rishe17',
   linkedin: 'https://linkedin.com/in/gurbashish-sena-nayak',
-  resumePdfPath: '/Gurbashish_Sena_Nayak_Resume.pdf',
+  resumePdfPath: `${import.meta.env.BASE_URL}Gurbashish_Sena_Nayak_Resume.pdf`,
   college: 'MVJ College of Engineering',
   degree: 'B.Tech. in Computer Science & Engineering',
   graduation: 'Expected June 2027',
